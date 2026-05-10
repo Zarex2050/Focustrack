@@ -1,45 +1,98 @@
-# Miscellaneous
-*.class
-*.log
-*.pyc
-*.swp
-.DS_Store
-.atom/
-.build/
-.buildlog/
-.history
-.svn/
-.swiftpm/
-migrate_working_dir/
-
-# IntelliJ related
-*.iml
-*.ipr
-*.iws
-.idea/
-
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
-
-# Flutter/Dart/Pub related
-**/doc/api/
-**/ios/Flutter/.last_build_id
+# ============================================================
+# Flutter / Dart / Pub
+# ============================================================
 .dart_tool/
+.flutter-plugins
 .flutter-plugins-dependencies
 .pub-cache/
 .pub/
 /build/
 /coverage/
+**/doc/api/
+**/ios/Flutter/.last_build_id
+pubspec.lock          # descomenta si es una libreria; para apps se puede commitear
+# pubspec.lock        # deja comentado para mantener builds reproducibles en app
 
-# Symbolication related
+# ============================================================
+# Firebase — NUNCA subir a version control
+# ============================================================
+google-services.json
+GoogleService-Info.plist
+firebase_app_id_file.json
+.firebaserc          # puede contener IDs de proyectos privados
+
+# ============================================================
+# Android
+# ============================================================
+/android/app/debug/
+/android/app/profile/
+/android/app/release/
+/android/local.properties          # ruta al SDK local, varia por maquina
+/android/.gradle/
+/android/captures/
+/android/app/*.jks                 # keystores de firma
+/android/app/*.keystore
+*.jks
+*.keystore
+key.properties                     # credenciales del keystore
+
+# ============================================================
+# iOS / macOS
+# ============================================================
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Flutter/Flutter.podspec
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/app.flx
+**/ios/Flutter/app.zip
+**/ios/Flutter/engine
+**/ios/.symlinks/
+**/ios/Pods/
+**/ios/Runner.xcworkspace/
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+**/macos/Flutter/Flutter-Debug.xcconfig
+**/macos/Flutter/Flutter-Release.xcconfig
+**/macos/.symlinks/
+**/macos/Pods/
+
+# ============================================================
+# IDEs — IntelliJ / Android Studio / VS Code
+# ============================================================
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ============================================================
+# Sistema operativo
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+.atom/
+.history/
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# ============================================================
+# Logs y temporales
+# ============================================================
+*.log
+*.class
+*.pyc
+*.orig
+
+# ============================================================
+# Symbolication / Obfuscation
+# ============================================================
 app.*.symbols
-
-# Obfuscation related
 app.*.map.json
 
-# Android Studio will place build artifacts here
-/android/app/debug
-/android/app/profile
-/android/app/release
+# ============================================================
+# Claude Code
+# ============================================================
+.claude/
